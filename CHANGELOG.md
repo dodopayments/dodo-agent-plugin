@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.8.2 - 2026-12-30
+
+Skill resynced from [`dodopayments/skills`](https://github.com/dodopayments/skills) at `8b7e38b`.
+
+### Changed
+
+- **Brand guidance** ([dodopayments/skills#40](https://github.com/dodopayments/skills/pull/40), thanks to @batmanscode). A new section in the products reference explains how to choose the brand before the first sale: the brand sets the name and logo at checkout and the text on the customer's bank statement, and a subscription keeps the brand it started with. The go-live checklist has a matching item.
+
 ## 0.8.1 - 2026-12-30
 
 Skill resynced from [`dodopayments/skills`](https://github.com/dodopayments/skills) at `43f87d3`.
