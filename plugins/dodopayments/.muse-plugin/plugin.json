@@ -2,7 +2,7 @@
     "schemaVersion": 1,
     "name": "dodopayments",
     "displayName": "Dodo Payments",
-    "version": "0.8.0",
+    "version": "0.8.1",
     "description": "Dodo Payments for Muse Code: the dodo-payments integration agent skill and the Dodo Payments MCP server.",
     "author": {
         "name": "Dodo Payments",
