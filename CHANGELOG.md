@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.8.1 - 2026-12-30
+
+Skill resynced from [`dodopayments/skills`](https://github.com/dodopayments/skills) at `43f87d3`.
+
+### Changed
+
+- **License key guidance** ([dodopayments/skills#75](https://github.com/dodopayments/skills/pull/75)). A new section says what a license response proves: responses are unsigned, so a check inside an app on the customer's device is a deterrent, not proof of purchase. It describes the server-side pattern for apps that need more. The sample now checks the product on activation, rejects a last-validated date in the future, ignores `DODO_PAYMENTS_BASE_URL`, and keeps the stored license after a server error. If you built a license check from an earlier version, compare it with the new sample.
+- **SDK 2.67.0** ([dodopayments/skills#63](https://github.com/dodopayments/skills/pull/63)): the webhook reference lists 60 event types (was 48), and the adapter reference adds React Router, the checkout options and the webhook handler names.
+
 ## 0.8.0 - 2026-11-09
 
 One MCP server and one skill. Before this release the 18 skill descriptions (about 1.6k tokens) and two servers' tool lists loaded into every session. Now a session loads one short skill description and one tool list.
