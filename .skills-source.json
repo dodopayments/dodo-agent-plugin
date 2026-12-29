@@ -3,7 +3,7 @@
     "repository": "https://github.com/dodopayments/skills",
     "branch": "main",
     "path": "dodo-payments",
-    "commit": "43f87d3aab494a96db10e2d2201a6f29f71b8aa8",
+    "commit": "8b7e38bf07ab833f3277ee68f6560b34d96d97fa",
     "syncedAt": "2026-12-29",
     "transforms": [],
     "//skills": "Explicit expected skill set. scripts/conformance.mjs asserts skills/ matches this exactly, so an upstream addition or removal surfaces as a reviewable diff here instead of a silently changed count.",
